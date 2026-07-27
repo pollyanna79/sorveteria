@@ -33,7 +33,7 @@
 }
 
 .img {
-  width: 50%;
+  width: 100%;
   height: auto;
   object-fit: cover;
 }
@@ -67,21 +67,23 @@
 
 @media (max-width: 768px){
   .texto_banner h1 {
-    font-size: 60px;
+    font-size: 50px;
   }
 
   .secao_nossos_sabores {
     flex-direction: column;
     align-items: center;
   }
-
+.img {
+    width: 100%;
+  }
   .img_card {
     width: 100%;
   }
 
   .container_texto {
     width: 100%;
-    padding: 100px 20px;
+    padding: 50px 20px;
   }
 
   .secao_nossos_eventos {
@@ -97,10 +99,10 @@
 
 @media (max-width: 425px){
   .texto_banner h1 {
-    font-size: 40px;
+    font-size: 32px;
   }
 
   .secao_banner {
-    background-size: 400px;
+    background-size: 220px;
   }
 }

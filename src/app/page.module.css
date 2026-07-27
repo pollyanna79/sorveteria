@@ -8,10 +8,9 @@
   background-image: url('/banner-home.png');
   background-position: center;
   background-repeat: no-repeat;
-  background-size: 500px;
+  background-size: cover; /* Faz a imagem ocupar todo o espaço proporcionalmente */
   background-color: rgb(249, 219, 121);
 }
-
 .texto_banner {
   display: flex;
   flex-direction: column;

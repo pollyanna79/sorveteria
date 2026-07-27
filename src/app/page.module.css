@@ -1,6 +1,6 @@
 .secao_banner {
   width: 100%;
-  min-height: 100vh;
+  min-height: 40vh;
   position: relative;
   display: flex;
   align-items: center;
@@ -8,7 +8,7 @@
   background-image: url('/banner-home.png');
   background-position: center;
   background-repeat: no-repeat;
-  background-size: 500px;
+  background-size: 300px;
   background-color: rgb(249, 219, 121);
 }
 

@@ -37,11 +37,11 @@ export default function Home() {
               aqui com a gente.
             </p>
           </div>
-          <img src="/eventos-image.jpg" alt="mesa de festa" />
+          <img src="/eventos-image.jpg" alt="mesa de festa" className={estilos.img} />
         </section>
 
         <section className={estilos.secao_sobre_nos}>
-          <img src="/sobre-image.jpg" alt="pessoas comendo sorvete" />
+          <img src="/sobre-image.jpg" alt="pessoas comendo sorvete" className={estilos.img}/>
           <div className={estilos.container_texto}>
             <h2>SOBRE NÓS</h2>
             <span>Alegria em cada casquinha!</span>

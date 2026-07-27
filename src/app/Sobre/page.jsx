@@ -13,7 +13,7 @@ export default function Sobre() {
           <section className={estilos.secao_sobre_nos}>
             <div>
               <h2>Sobre Nós</h2>
-              <span>Nós simplesmente amamos sorvete!</span>
+              <span>Nós simplesmente amamos Sorvete!</span>
               <p>
                 Somos uma empresa apaixonada pelo que faz. Colocamos amor em cada
                 sorvete produzido. Fazemos o melhor sorvete para os nossos

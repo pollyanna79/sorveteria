@@ -44,7 +44,7 @@ export default function Sabores(){
               <img src='/sorbet-limao.png' alt="sorbet de limão siciliano" />
               <h3>Sorvete de Limão Siciliano</h3>
               <p>
-                O incrivel sorvete gourmet de limão siciliano vai te encantar.
+                O incrível sorvete gourmet de limão siciliano vai te encantar.
               </p>
             </div>
           </div>

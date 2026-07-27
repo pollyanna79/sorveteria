@@ -1,3 +1,4 @@
+/* --- Banner Principal --- */
 .secao_banner {
   width: 100%;
   min-height: 100vh;
@@ -21,22 +22,28 @@
 }
 
 .texto_banner h1 {
-  font-size: 100px;
+  font-size: 80px;
   color: white;
   text-shadow: 3px 5px 2px #474747;
 }
 
+/* --- Seções de Conteúdo --- */
 .secao_nossos_sabores,
 .secao_nossos_eventos,
 .secao_sobre_nos {
   width: 100%;
   display: flex;
+  background-color: white; /* Mantém o fundo branco limpo nas seções de baixo */
 }
 
-.img {
-  width: 100%;
+/* Garante que todas as imagens preencham a sua metade corretamente */
+.secao_nossos_sabores img,
+.secao_nossos_eventos img,
+.secao_sobre_nos img {
+  width: 50%;
   height: auto;
   object-fit: cover;
+  display: block;
 }
 
 .container_texto {
@@ -46,7 +53,8 @@
   align-items: center;
   justify-content: center;
   gap: 20px;
-  padding: 100px 50px;
+  padding: 80px 50px;
+  box-sizing: border-box;
 }
 
 .container_texto h2 {
@@ -66,31 +74,30 @@
   text-align: center;
 }
 
+/* --- Responsividade para Celular / Tablet --- */
 @media (max-width: 768px){
   .texto_banner h1 {
-    font-size: 50px;
+    font-size: 45px;
   }
 
   .secao_nossos_sabores {
     flex-direction: column;
     align-items: center;
   }
-  
-  .img {
-    width: 100%;
-  }
-  
-  .img_card {
-    width: 100%;
+
+  .secao_nossos_sabores img,
+  .secao_nossos_eventos img,
+  .secao_sobre_nos img {
+    width: 100%; /* No celular a imagem ocupa 100% da largura */
   }
 
   .container_texto {
     width: 100%;
-    padding: 50px 20px;
+    padding: 40px 20px;
   }
 
   .secao_nossos_eventos {
-    flex-direction: column-reverse;
+    flex-direction: column-reverse; /* Mantém a ordem correta para eventos no mobile */
     align-items: center;
   }
 
@@ -102,6 +109,6 @@
 
 @media (max-width: 425px){
   .texto_banner h1 {
-    font-size: 32px;
+    font-size: 28px;
   }
 }

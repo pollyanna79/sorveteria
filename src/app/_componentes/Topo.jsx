@@ -7,8 +7,8 @@ export default function Topo() {
           <img src="/logo.png" alt="logomarca"/>
           <nav>
             <Link className={estilos.link_topo} href='/'>Home</Link>
-            <Link className={estilos.link_topo}href='/Sabores'>Sabores</Link>
-            <Link className={estilos.link_topo}href='/Sobre'>Sobre</Link>
+            <Link className={estilos.link_topo}href='/sabores'>Sabores</Link>
+            <Link className={estilos.link_topo}href='/sobre'>Sobre</Link>
           </nav>
         </div> 
       </header>

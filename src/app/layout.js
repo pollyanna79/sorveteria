@@ -1,5 +1,5 @@
-import Topo from "./componentes/Topo";
-import Rodape from "./Rodape/page";
+import Topo from "./_componentes/Topo";
+import Rodape from "./_Rodape/page";
 import "./globals.css";
 
 
